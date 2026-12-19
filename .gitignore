@@ -1,0 +1,40 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Streamlit local secrets
+.streamlit/secrets.toml
+
+# Environment variables
+.env
+.env.*
+
+# IDE & OS files
+.vscode/
+.idea/
+*.swp
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Generated runtime data (keep folder tracked via .gitkeep)
+data/*.csv
+!data/.gitkeep
